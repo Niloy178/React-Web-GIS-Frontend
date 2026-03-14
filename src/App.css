@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.full-page{
+    display: flex;
+}
+
+.sidebar {
+    width: 20%;
+    background-color: coral;
+}
+
+.sidebar > h2 {
+    text-align: center;
+    color: aliceblue;
+}
+.map-contianer{
+    width: 80%;
+}
+
+.map-contianer > h1{
+    text-align: center;
+    background-color: cyan;
+}
